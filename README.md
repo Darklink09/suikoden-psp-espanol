@@ -45,7 +45,7 @@ Probado en PPSSPP.
 ## Créditos
 
 - **Traducción y adaptación a PSP:** Darklink09
-- **Base:** parche al inglés t402 (v402) de Genso Suikoden I&II para PSP
+- **Base:** parche al inglés t402 (v402) de Genso Suikoden I&II para PSP - PALE ABYSS
 - **Suikoden 1:** traducción al español de **foldo** (v0.8, [romhacking.net](https://www.romhacking.net/translations/5447/)), basada en el parche de **Pablito's / Vagrant Traducciones**; corrección de los hechizos Clay Guardian y Guardian of Earth por **Pyriel**
 - **Suikoden 2:** traducción oficial de **Konami** para PAL (España)
 
